@@ -492,6 +492,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 ### Inference
 
 - <img src="https://img.shields.io/github/stars/vllm-project/production-stack?style=social" height="17" align="texttop"/> [vLLM Production Stack](https://github.com/vllm-project/production-stack) - vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization
+- [Qwen3.8 Local Deployment Guide](https://github.com/xiaoxianxian/qwen3.8-deployment) - Complete Mac/Apple Silicon guide to running Qwen3.8-27B locally via Ollama (MLX vs GGUF, MTP, quantization, troubleshooting).
 
 [Back to Table of Contents](#table-of-contents)
 
