@@ -530,6 +530,8 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 
 ### Agents
 
+- <img src="https://img.shields.io/github/stars/chongyangzhang92-hub/Sol-Next?style=social" height="17" align="texttop"/> [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) - fast, token-efficient open-source Rust + Kotlin Android AI agent (Android 10–16) with BYOK & local Ollama support, isolated background virtual display, offline voice, and MCP server
+
 - <img src="https://img.shields.io/github/stars/obra/superpowers?style=social" height="17" align="texttop"/> [superpowers](https://github.com/obra/superpowers) - an agentic skills framework & software development methodology that works
 - <img src="https://img.shields.io/github/stars/NirDiamant/GenAI_Agents?style=social" height="17" align="texttop"/> [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) - tutorials and implementations for various Generative AI Agent techniques
 - <img src="https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=social" height="17" align="texttop"/> [500+ AI Agent Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) - a curated collection of AI agent use cases across various industries
