@@ -52,6 +52,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/menloresearch/jan?style=social" height="17" align="texttop"/> [jan](https://github.com/menloresearch/jan) - an open source alternative to ChatGPT that runs 100% offline on your computer
 - <img src="https://img.shields.io/github/stars/ChatBoxAI/ChatBox?style=social" height="17" align="texttop"/> [ChatBox](https://github.com/ChatBoxAI/ChatBox) - user-friendly desktop client app for AI models/LLMs
 - <img src="https://img.shields.io/github/stars/lemonade-sdk/lemonade?style=social" height="17" align="texttop"/> [lemonade](https://github.com/lemonade-sdk/lemonade) - a local LLM server with GPU and NPU Acceleration
+- [Destiny by Nandai Jewels](https://nandai.org/) - native Swift 6 and Metal 3 Apple Silicon desktop platform running local GGUF models (78.62 tok/s on M4 Pro, 0 B dirty mmap pages) with a zero-login $0 free tier, 42.30 GB Hugging Face GGUFs, and MIT stdio MCP server
 
 [Back to Table of Contents](#table-of-contents)
 
