@@ -321,6 +321,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/awslabs/mcp?style=social" height="17" align="texttop"/> [awslabs/mcp](https://github.com/awslabs/mcp) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP
 - <img src="https://img.shields.io/github/stars/sooperset/mcp-atlassian?style=social" height="17" align="texttop"/> [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - <img src="https://img.shields.io/github/stars/bytebase/dbhub?style=social" height="17" align="texttop"/> [dbhub](https://github.com/bytebase/dbhub) - zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite
+- <img src="https://img.shields.io/github/stars/theluckystrike/huggingface-models-hub-mcp?style=social" height="17" align="texttop"/> [huggingface-models-hub-mcp](https://github.com/theluckystrike/huggingface-models-hub-mcp) - zero-key MCP server for searching open-weight AI models, datasets, downloads, licenses, and trending releases on Hugging Face Hub
 
 [Back to Table of Contents](#table-of-contents)
 
