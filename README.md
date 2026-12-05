@@ -104,6 +104,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ### Explorers, Benchmarks, Leaderboards
 
+- [On-Device ASR Benchmark (25 languages)](https://github.com/founden-bot/on-device-asr-benchmark) - CC BY 4.0 local speech recognition benchmark comparing NVIDIA Parakeet TDT 0.6B v3, OpenAI Whisper large-v3-turbo, and Apple SpeechTranscriber across 2,500 FLEURS clips with every transcript, WER/FER, speed, and SHA-256 hash published.
 - [Arena](https://arena.ai/) - benchmark & compare the best AI models
 - [AI Models & API Providers Analysis](https://artificialanalysis.ai/) - understand the AI landscape to choose the best model and provider for your use case
 - [SWE-rebench](https://swe-rebench.com/) - a continuously evolving and decontaminated benchmark for software engineering LLMs
