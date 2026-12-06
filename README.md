@@ -542,6 +542,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 - <img src="https://img.shields.io/github/stars/oxbshw/LLM-Agents-Ecosystem-Handbook?style=social" height="17" align="texttop"/> [LLM Agents & Ecosystem Handbook](https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook) - one-stop handbook for building, deploying, and understanding LLM agents with 60+ skeletons, tutorials, ecosystem guides, and evaluation tools
 - <img src="https://img.shields.io/badge/Google-%234285F4?logo=google&logoColor=red" height="17" align="texttop"/> [601 real-world gen AI use cases](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders) - 601 real-world gen AI use cases from the world's leading organizations by Google
 - <img src="https://img.shields.io/badge/OpenAI-%23412991?logo=openai" height="17" align="texttop"/> [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) - a practical guide to building agents by OpenAI
+- <img src="https://img.shields.io/github/stars/paladin-2024/Offline-ai-agent-setup?style=social" height="17" align="texttop"/> [Offline AI Agent Setup](https://github.com/paladin-2024/Offline-ai-agent-setup) - step-by-step guide to running a fully offline AI coding agent (LM Studio + Goose) on a single consumer GPU, including real failure modes and fixes for Linux, Windows, and macOS
 
 [Back to Table of Contents](#table-of-contents)
 
