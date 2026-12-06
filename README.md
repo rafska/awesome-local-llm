@@ -321,6 +321,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/awslabs/mcp?style=social" height="17" align="texttop"/> [awslabs/mcp](https://github.com/awslabs/mcp) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP
 - <img src="https://img.shields.io/github/stars/sooperset/mcp-atlassian?style=social" height="17" align="texttop"/> [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - <img src="https://img.shields.io/github/stars/bytebase/dbhub?style=social" height="17" align="texttop"/> [dbhub](https://github.com/bytebase/dbhub) - zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite
+- <img src="https://img.shields.io/github/stars/xgbtxy/pi-solohost-costguard?style=social" height="17" align="texttop"/> [pi-solohost-costguard](https://github.com/xgbtxy/pi-solohost-costguard) - self-hosted, zero-dependency Node.js LLM API cost comparator (12 official models with prompt-cache discounts), 80/20 hybrid routing planner, local monthly spend redline guard, Streamable HTTP MCP server (`POST /mcp`), and x402 HTTP 402 compute metering sandbox
 
 [Back to Table of Contents](#table-of-contents)
 
