@@ -263,6 +263,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Hunyuan3D](https://huggingface.co/collections/tencent/hunyuan3d) - a collection of everything related (models, datasets etc.) to 3D assets generation from Tencent
 - [Hunyuan-GameCraft-1.0](https://huggingface.co/tencent/Hunyuan-GameCraft-1.0) - a novel framework for high-dynamic interactive video generation in game environments
 - [void-model](https://huggingface.co/netflix/void-model) - a model from Netflix that removes objects from videos along with all interactions they induce on the scene — not just secondary effects like shadows and reflections, but physical interactions like objects falling when a person is removed
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 [Back to Table of Contents](#table-of-contents)
 
