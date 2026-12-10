@@ -423,6 +423,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/langchain-ai/local-deep-researcher?style=social" height="17" align="texttop"/> [local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) - fully local web research and report writing assistant
 - <img src="https://img.shields.io/github/stars/LearningCircuit/local-deep-research?style=social" height="17" align="texttop"/> [local-deep-research](https://github.com/LearningCircuit/local-deep-research) - an AI-powered research assistant for deep, iterative research
 - <img src="https://img.shields.io/github/stars/murtaza-nasir/maestro?style=social" height="17" align="texttop"/> [maestro](https://github.com/murtaza-nasir/maestro) - an AI-powered research application designed to streamline complex research tasks
+- <img src="https://img.shields.io/github/stars/zhanghucheng/patentgrow?style=social" height="17" align="texttop"/> [PatentGrow](https://github.com/zhanghucheng/patentgrow) - local-first Tauri 2 + Rust desktop workbench using local Ollama models for R&D patent invention mining, prior-art claim charts, and 7-chapter CNIPA/USPTO disclosure DOCX + Draw.io/SVG drafting ([website](https://patentgrow.meloza.app))
 
 [Back to Table of Contents](#table-of-contents)
 
