@@ -246,6 +246,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/OpenAI-%23412991?logo=openai" height="17" align="texttop"/> [gpt-oss-safeguard](https://huggingface.co/collections/openai/gpt-oss-safeguard) - a collection of safety reasoning models built-upon gpt-oss from OpenAI
 - <img src="https://img.shields.io/badge/OpenAI-%23412991?logo=openai" height="17" align="texttop"/> [privacy-filter](https://huggingface.co/openai/privacy-filter) - a bidirectional token-classification model from OpenAI for personally identifiable information (PII) detection and masking in text
 - [AprielGuard](https://huggingface.co/ServiceNow-AI/AprielGuard) - a safeguard model designed to detect and mitigate both safety risks and security threats in LLM interactions
+- [RAIW AI Image Detector](https://huggingface.co/wiltodelta/ai-image-detector) - an Apache-2.0 CPU-only ONNX + 512-d pixel-forensics AI image detector and 10-provider source classifier (61.4 MB, 0% FPR on 200 non-AI traps)
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -263,6 +264,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Hunyuan3D](https://huggingface.co/collections/tencent/hunyuan3d) - a collection of everything related (models, datasets etc.) to 3D assets generation from Tencent
 - [Hunyuan-GameCraft-1.0](https://huggingface.co/tencent/Hunyuan-GameCraft-1.0) - a novel framework for high-dynamic interactive video generation in game environments
 - [void-model](https://huggingface.co/netflix/void-model) - a model from Netflix that removes objects from videos along with all interactions they induce on the scene — not just secondary effects like shadows and reflections, but physical interactions like objects falling when a person is removed
+- [RAIW AI Text Humanizer 9B](https://huggingface.co/wiltodelta/ai-text-humanizer) - an Apache-2.0 9-language factual prose rewriter and AI text humanizer (Qwen3.5-9B, GGUF for Ollama/llama.cpp + Apple Silicon MLX)
 
 [Back to Table of Contents](#table-of-contents)
 
