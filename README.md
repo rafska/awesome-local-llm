@@ -482,6 +482,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Strix Halo AI Toolboxes](https://strix-halo-toolboxes.com/) - toolboxes for GenAI on AMD Ryzen AI MAX+: containerized environments for LLMs, Image Generation, and Fine-tuning
 - [Strix Halo Wiki](https://strixhalo.wiki/) - a website to gather important information and practical guides for systems powered by AMD Ryzen AI MAX and MAX+ processors
 - <img src="https://img.shields.io/github/stars/paudley/ai-notes?style=social" height="17" align="texttop"/> [ai-notes](https://github.com/paudley/ai-notes) - random AI notes for working with local models or playing around with random machine learning bits
+- [CanIRunLocal](https://canirunlocal.si) - pick a GPU or Mac and see which open LLMs fit, at which quant, with Ollama, LM Studio, llama.cpp, MLX and vLLM setup commands
 
 [Back to Table of Contents](#table-of-contents)
 
