@@ -402,6 +402,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 [Back to Table of Contents](#table-of-contents)
 
+- <img src="https://img.shields.io/github/stars/abddba1313-art/longctx-proxy?style=social" height="17" align="texttop"/> [longctx-proxy](https://github.com/abddba1313-art/longctx-proxy) - OpenAI-compatible long-context monitoring proxy: plots what a model actually remembers (echo/probe baseline curves); cache-aware compression and a loop guard for local models
+
 ### Testing, Evaluation and Observability
 
 - <img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" height="17" align="texttop"/> [langfuse](https://github.com/langfuse/langfuse) - an open-source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more
