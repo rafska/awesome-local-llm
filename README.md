@@ -373,6 +373,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/simular-ai/Agent-S?style=social" height="17" align="texttop"/> [Agent-S](https://github.com/simular-ai/Agent-S) - an open agentic framework that uses computers like a human
 - <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" height="17" align="texttop"/> [self-operating-computer](https://github.com/OthersideAI/self-operating-computer) - a framework to enable multimodal models to operate a computer
 - <img src="https://img.shields.io/github/stars/MiniMax-AI/OpenRoom?style=social" height="17" align="texttop"/> [OpenRoom](https://github.com/MiniMax-AI/OpenRoom) - a browser-based desktop where AI Agent operates every app through natural language, from MiniMaxAI
+- <img src="https://img.shields.io/github/stars/joenayer/computer-use-mini?style=social" height="17" align="texttop"/> [computer-use-mini](https://github.com/joenayer/computer-use-mini) - single-binary Rust MCP server and Chrome extension for background control of your real signed-in Chrome browser, desktop apps, terminal PTYs, and filesystem without stealing focus
 
 [Back to Table of Contents](#table-of-contents)
 
