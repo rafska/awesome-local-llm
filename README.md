@@ -340,6 +340,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ### Coding Agents
 
+- <img src="https://img.shields.io/github/stars/DogusTech/turaen?style=social" height="17" align="texttop"/> [Turaen](https://github.com/DogusTech/turaen) - a Windows coding agent that uses local Ollama models to edit files, run PowerShell commands, and review diffs
 - <img src="https://img.shields.io/github/stars/sst/opencode?style=social" height="17" align="texttop"/> [opencode](https://github.com/sst/opencode) - a AI coding agent built for the terminal
 - <img src="https://img.shields.io/github/stars/stablyai/orca?style=social" height="17" align="texttop"/> [orca](https://github.com/stablyai/orca) - the AI orchestrator for 100x builders
 - <img src="https://img.shields.io/github/stars/zed-industries/zed?style=social" height="17" align="texttop"/> [zed](https://github.com/zed-industries/zed) - a next-generation code editor designed for high-performance collaboration with humans and AI
