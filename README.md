@@ -97,6 +97,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/oobabooga/text-generation-webui?style=social" height="17" align="texttop"/> [Text generation web UI](https://github.com/oobabooga/text-generation-webui) - LLM UI with advanced features, easy setup, and multiple backend support
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="texttop"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
 - <img src="https://img.shields.io/github/stars/n4ze3m/page-assist?style=social" height="17" align="texttop"/> [Page Assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
+- <img src="https://img.shields.io/github/stars/JayDev-27/claude-desktop-ditto?style=social" height="17" align="texttop"/> [Ditto](https://github.com/JayDev-27/claude-desktop-ditto) - macOS workspace for chat and coding agents (Claude Code, Codex, OpenCode) on local models through Ollama or LM Studio, or hosted providers
 
 [Back to Table of Contents](#table-of-contents)
 
