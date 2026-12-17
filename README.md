@@ -442,6 +442,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/sgl-project/SpecForge?style=social" height="17" align="texttop"/> [SpecForge](https://github.com/sgl-project/SpecForge) - train speculative decoding models effortlessly and port them smoothly to SGLang serving
 
 [Back to Table of Contents](#table-of-contents)
+- <img src="https://img.shields.io/github/stars/l4rp7/ns-rsi?style=social" height="17" align="texttop"/> [ns-rsi](https://github.com/l4rp7/ns-rsi) - local recursive self-improvement daemon with shadow-adapter hot-swapping, Frequent-Directions null-space zero-forgetting, power-safe delta checkpoints, and an OpenAI-compatible API
 
 ### Security and Sandboxing
 
