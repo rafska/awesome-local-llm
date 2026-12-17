@@ -364,6 +364,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/carlrobertoh/ProxyAI?style=social" height="17" align="texttop"/> [ProxyAI](https://github.com/carlrobertoh/ProxyAI) - the leading open-source AI copilot for JetBrains
 
 [Back to Table of Contents](#table-of-contents)
+- <img src="https://img.shields.io/github/stars/cybergah/airgap?style=social" height="17" align="texttop"/> [airgap](https://github.com/cybergah/airgap) - a security-hardened coding agent for local models via Ollama, with approval gates, a command analyzer and an optional network-less Docker sandbox
 
 ### Computer Use
 
