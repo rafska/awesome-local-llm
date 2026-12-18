@@ -104,6 +104,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 ### Explorers, Benchmarks, Leaderboards
 
 - [Arena](https://arena.ai/) - benchmark & compare the best AI models
+- [Consumer Bench](https://consumerbenchmark.xyz/) - local LLM coding benchmarks (tok/s, accuracy, memory) on consumer hardware, one fixed RTX 5060 Ti 16 GB rig
 - [AI Models & API Providers Analysis](https://artificialanalysis.ai/) - understand the AI landscape to choose the best model and provider for your use case
 - [SWE-rebench](https://swe-rebench.com/) - a continuously evolving and decontaminated benchmark for software engineering LLMs
 - <img src="https://img.shields.io/github/stars/petergpt/bullshit-benchmark?style=social" height="17" align="texttop"/> [BullshitBench](https://github.com/petergpt/bullshit-benchmark) - measure whether AI models challenge nonsensical prompts instead of confidently answering them
