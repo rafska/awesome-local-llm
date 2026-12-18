@@ -363,6 +363,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/ThePrimeagen/99?style=social" height="17" align="texttop"/> [99](https://github.com/ThePrimeagen/99) - neovim AI agent done right
 - <img src="https://img.shields.io/github/stars/carlrobertoh/ProxyAI?style=social" height="17" align="texttop"/> [ProxyAI](https://github.com/carlrobertoh/ProxyAI) - the leading open-source AI copilot for JetBrains
 
+- <img src="https://img.shields.io/github/stars/jaredlh33/meridian?style=social" height="17" align="texttop"/> [meridian](https://github.com/jaredlh33/meridian) - second brain + six-seat coding team (plan/code/tune/research/write/review) that runs locally via Ollama, on free API keys, or pay-per-answer vouchers
+
 [Back to Table of Contents](#table-of-contents)
 
 ### Computer Use
