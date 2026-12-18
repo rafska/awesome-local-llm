@@ -151,6 +151,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [Ornith-1.5](https://huggingface.co/collections/ornith-ai/ornith-15) - a collection of open-source models for agentic tasks and coding
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [MiniCPM5](https://huggingface.co/collections/openbmb/minicpm5) - a collection of SOTA on-device LLMs, small yet powerful
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [LFM3](https://huggingface.co/collections/LiquidAI/lfm3) - a family of models from LiquidAI designed for specialized on-device intelligence
+- <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [Terminus 1](https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF) - a 1.57B open-weights model for English + 7 Indian languages, 1.30 GB Q4_K_M, ~22 tok/s on 4 CPU threads
 
 [Back to Table of Contents](#table-of-contents)
 
