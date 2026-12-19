@@ -63,6 +63,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/exo-explore/exo?style=social" height="17" align="texttop"/> [exo](https://github.com/exo-explore/exo) - run your own AI cluster at home with everyday devices
 - <img src="https://img.shields.io/github/stars/microsoft/BitNet?style=social" height="17" align="texttop"/> [BitNet](https://github.com/microsoft/BitNet) - official inference framework for 1-bit LLMs
 - <img src="https://img.shields.io/github/stars/Niko1221/Strata?style=social" height="17" align="texttop"/> [Strata](https://github.com/Niko1221/Strata) - Qwen3.8-Flash-Next on any consumer hardware
+- <img src="https://img.shields.io/github/stars/abddba1313-art/Strata-1?style=social" height="17" align="texttop"/> [Strata-1](https://github.com/abddba1313-art/Strata-1) - fork of Strata tracking upstream, plus RX 7900 XT (gfx1100) tuning notes and the current production config
 - <img src="https://img.shields.io/github/stars/sgl-project/sglang?style=social" height="17" align="texttop"/> [sglang](https://github.com/sgl-project/sglang) - a fast serving framework for large language models and vision language models
 - <img src="https://img.shields.io/github/stars/jundot/omlx?style=social" height="17" align="texttop"/> [omlx](https://github.com/jundot/omlx) - LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 - <img src="https://img.shields.io/github/stars/GeeeekExplorer/nano-vllm?style=social" height="17" align="texttop"/> [Nano-vLLM](https://github.com/GeeeekExplorer/nano-vllm) - a lightweight vLLM implementation built from scratch
@@ -411,6 +412,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/Giskard-AI/giskard?style=social" height="17" align="texttop"/> [giskard](https://github.com/Giskard-AI/giskard) - an open-source evaluation & testing for AI & LLM systems
 - <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=social" height="17" align="texttop"/> [agenta](https://github.com/Agenta-AI/agenta) - an open-source LLMOps platform: prompt playground, prompt management, LLM evaluation, and LLM observability all in one place
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="texttop"/> <img src="https://img.shields.io/github/stars/NVIDIA-NeMo/evaluator?style=social" height="17" align="texttop"/> [Evaluator](https://github.com/NVIDIA-NeMo/evaluator) - open-source library for scalable, reproducible evaluation of AI models and benchmarks
+- <img src="https://img.shields.io/github/stars/abddba1313-art/llm-digest-fidelity?style=social" height="17" align="texttop"/> [llm-digest-fidelity](https://github.com/abddba1313-art/llm-digest-fidelity) - harness + four findings on LLM-based context compression (fact recall, collapse guard, amortisation)
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -467,6 +469,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/minitap-ai/mobile-use?style=social" height="17" align="texttop"/> [mobile-use](https://github.com/minitap-ai/mobile-use) - a powerful, open-source AI agent that controls your Android or IOS device using natural language
 - <img src="https://img.shields.io/github/stars/gabber-dev/gabber?style=social" height="17" align="texttop"/> [gabber](https://github.com/gabber-dev/gabber) - build AI applications that can see, hear, and speak using your screens, microphones, and cameras as inputs
 - <img src="https://img.shields.io/github/stars/sevenreasons/promptcat?style=social" height="17" align="texttop"/> [promptcat](https://github.com/sevenreasons/promptcat) - a zero-dependency prompt manager/catalog/library in a single HTML file
+- <img src="https://img.shields.io/github/stars/abddba1313-art/ImeBridge?style=social" height="17" align="texttop"/> [ImeBridge](https://github.com/abddba1313-art/ImeBridge) - Windows type-to-translate bridge: single exe + GGUF via llama.cpp, selection translation and write-back, no Ollama
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -483,6 +486,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Strix Halo AI Toolboxes](https://strix-halo-toolboxes.com/) - toolboxes for GenAI on AMD Ryzen AI MAX+: containerized environments for LLMs, Image Generation, and Fine-tuning
 - [Strix Halo Wiki](https://strixhalo.wiki/) - a website to gather important information and practical guides for systems powered by AMD Ryzen AI MAX and MAX+ processors
 - <img src="https://img.shields.io/github/stars/paudley/ai-notes?style=social" height="17" align="texttop"/> [ai-notes](https://github.com/paudley/ai-notes) - random AI notes for working with local models or playing around with random machine learning bits
+- <img src="https://img.shields.io/github/stars/abddba1313-art/qwen4-7900xt-strata-tuning?style=social" height="17" align="texttop"/> [qwen4-7900xt-strata-tuning](https://github.com/abddba1313-art/qwen4-7900xt-strata-tuning) - Strata 0.1.73 tuning log on one RX 7900 XT (gfx1100, Windows HIP): 4,700+ tok/s at 47K prefill, hipBLASLt table, MTP drafter, 20 sections of wins and dead ends
 
 [Back to Table of Contents](#table-of-contents)
 
