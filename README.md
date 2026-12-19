@@ -494,6 +494,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/karpathy/nanochat?style=social" height="17" align="texttop"/> [nanochat](https://github.com/karpathy/nanochat) - a full-stack implementation of an LLM like ChatGPT in a single, clean, minimal, hackable, dependency-lite codebase, designed to run on a single 8XH100 node via scripts like speedrun.sh, that run the entire pipeline start to end
 - <img src="https://img.shields.io/badge/YouTube-black?logo=youtube&logoColor=white&labelColor=%23FF0000" height="17" align="texttop"/> [Knowledge Distillation: How LLMs train each other](https://www.youtube.com/watch?v=jrJKRYAdh7I)
 - <img src="https://img.shields.io/github/stars/iuliaturc/gguf-docs?style=social" height="17" align="texttop"/> [gguf-docs](https://github.com/iuliaturc/gguf-docs) - Docs for GGUF quantization (unofficial)
+- [Inside a GGUF file](https://ahmedmemon.io/posts/inside-a-gguf-file/) - hand-decode a GGUF header, metadata, and tensor directory from a real SmolLM2 file
+- [A GGUF parser in Python](https://ahmedmemon.io/posts/parse-gguf-python/) - a 63-line struct.unpack reader for the header, metadata, tensor directory, and Q4_0/Q8_0 blocks
 - <img src="https://img.shields.io/badge/arXiv-%2525?logo=arxiv&logoColor=white&labelColor=%23B31B1B&color=black" height="17" align="texttop"/> [Embarrassingly Simple Self-Distillation
 Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 
