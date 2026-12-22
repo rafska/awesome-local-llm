@@ -565,7 +565,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 - <img src="https://img.shields.io/reddit/subreddit-subscribers/LLMDevs?style=social" height="17" align="texttop"/> [LLMDevs](https://www.reddit.com/r/LLMDevs)
 - <img src="https://img.shields.io/reddit/subreddit-subscribers/LocalLLM?style=social" height="17" align="texttop"/> [LocalLLM](https://www.reddit.com/r/LocalLLM)
 - <img src="https://img.shields.io/reddit/subreddit-subscribers/LocalAIServers?style=social" height="17" align="texttop"/> [LocalAIServers](https://www.reddit.com/r/LocalAIServers/)
-- [![GenAI monitor](https://img.shields.io/badge/genaimon-black?logo=telegram&logoColor=white&labelColor=%2326A5E4)](https://t.me/genaimon) - monitoring updates & fresh releases related to LLMs, diffusion models and Generative AI
+- [![GenAI monitor](https://img.shields.io/badge/GenAI_monitor-black?logo=telegram&logoColor=white&labelColor=%2326A5E4)](https://t.me/genaimon) - monitoring updates & fresh releases related to LLMs, diffusion models and Generative AI
 - [![0xSero](https://img.shields.io/badge/0xSero-black?logo=x&logoColor=white&labelColor=%23555555)](https://x.com/0xSero) - hands-on experiments with multi-GPU setups, model quantization and local LLM inference
 - [![MiaAI_lab](https://img.shields.io/badge/MiaAI__lab-black?logo=x&logoColor=white&labelColor=%23555555)](https://x.com/MiaAI_lab) - deployment recipes, benchmarks and inference optimizations for running large open models on NVIDIA DGX Spark and RTX GPUs
 
