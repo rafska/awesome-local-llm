@@ -549,6 +549,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 - <img src="https://img.shields.io/github/stars/NirDiamant/RAG_Techniques?style=social" height="17" align="texttop"/> [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques) - various advanced techniques for Retrieval-Augmented Generation (RAG) systems
 - <img src="https://img.shields.io/github/stars/NirDiamant/Controllable-RAG-Agent?style=social" height="17" align="texttop"/> [Controllable RAG Agent](https://github.com/NirDiamant/Controllable-RAG-Agent) - an advanced Retrieval-Augmented Generation (RAG) solution for complex question answering that uses sophisticated graph based algorithm to handle the tasks
 - <img src="https://img.shields.io/github/stars/lokeswaran-aj/langchain-rag-cookbook?style=social" height="17" align="texttop"/> [LangChain RAG Cookbook](https://github.com/lokeswaran-aj/langchain-rag-cookbook) - a collection of modular RAG techniques, implemented in LangChain + Python
+- <img src="https://img.shields.io/github/stars/github-AmanSinghRajput/RAGFuse?style=social" height="17" align="texttop"/> [RAGFuse](https://github.com/github-AmanSinghRajput/RAGFuse) - a Python RAG toolkit that runs fully offline with Ollama, LM Studio or local Hugging Face models, with the vector store and LLM swapped through configuration
 
 [Back to Table of Contents](#table-of-contents)
 
