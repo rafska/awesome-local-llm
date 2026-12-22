@@ -216,6 +216,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [VibeVoice](https://huggingface.co/collections/microsoft/vibevoice-68a2ef24a875c44be47b034f) - a collection of frontier text-to-speech models from Microsoft
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [Kitten TTS](https://huggingface.co/KittenML/models) - a collection of open-source realistic text-to-speech models designed for lightweight deployment and high-quality voice synthesis
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="texttop"/> <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [Streaming Sortformer Diarizer 4spk v2.1](https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1) - a streaming version of a novel end-to-end neural model for speaker diarization from NVIDIA
+- [FunASR](https://github.com/modelscope/FunASR) - a toolkit for local CPU transcription with SenseVoiceSmall, Paraformer, or Fun-ASR-Nano. The [native GGUF binaries](https://github.com/modelscope/FunASR/tree/main/runtime/llama.cpp) run inference without Python after you download the model weights
 
 [Back to Table of Contents](#table-of-contents)
 
