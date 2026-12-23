@@ -112,6 +112,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [Dubesor LLM Benchmark table](https://dubesor.de/benchtable) - small-scale manual performance comparison benchmark
 - [oobabooga benchmark](https://oobabooga.github.io/benchmark.html) - a list sorted by size (on disk) for each score
 - [CyberGym](https://www.cybergym.io/) - evaluating AI agents' real-world cybersecurity capabilities at scale
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - MIT/CC0 source-audited catalog, [interactive explorer](https://sophon-llc-voice-agent-benchmark-explorer.static.hf.space/), and CLI validator of 16 public voice-agent, ASR, and spoken tool-use benchmarks (archived on [Zenodo](https://doi.org/10.5281/zenodo.25570051))
 - <img src="https://img.shields.io/github/stars/IBM/vakra?style=social" height="17" align="absmiddle"/> [vakra](https://github.com/IBM/vakra) -  a benchmark for evaluating multi-hop, multi-source tool-calling in AI agents
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA/swe-serve?style=social" height="17" align="absmiddle"/> [swe-serve](https://github.com/NVIDIA/swe-serve) - an agentic benchmark of 53 production inference-engineering tasks derived from merged SGLang pull requests, run with Harbor
 
