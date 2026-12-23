@@ -103,6 +103,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ### Explorers, Benchmarks, Leaderboards
 
+- <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="texttop"/> [Local LLM Leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) - leaderboard comparing quants and fine-tunes of open models on agentic benchmarks against memory, time and cost
 - [Arena](https://arena.ai/) - benchmark & compare the best AI models
 - [AI Models & API Providers Analysis](https://artificialanalysis.ai/) - understand the AI landscape to choose the best model and provider for your use case
 - [SWE-rebench](https://swe-rebench.com/) - a continuously evolving and decontaminated benchmark for software engineering LLMs
