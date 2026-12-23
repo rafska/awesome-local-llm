@@ -450,6 +450,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social" height="17" align="absmiddle"/> [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - an open-source toolkit from NVIDIA for easily adding programmable guardrails to LLM-based conversational systems
 - <img src="https://img.shields.io/github/stars/archestra-ai/OpenAPPA?style=social" height="17" align="absmiddle"/> [OpenAPPA](https://github.com/archestra-ai/OpenAPPA) - deterministic guardrails that don't break agents
 - <img src="https://img.shields.io/github/stars/Root0ne/gguf-radar?style=social" height="17" align="absmiddle"/> [gguf-radar](https://github.com/Root0ne/gguf-radar) - checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files
+- <img src="https://img.shields.io/github/stars/Beaconfirewall/beacon?style=social" height="17" align="absmiddle"/> [Beacon Firewall](https://beaconfirewall.com) - offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions for hidden instructions before the agent acts. Runs fully offline on Windows and Linux in a binary under 2 MB, at about 0.2 ms per check. Free for individual developers, closed-source engine
 
 [Back to Table of Contents](#table-of-contents)
 
