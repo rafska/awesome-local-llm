@@ -360,6 +360,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/moonshotai/kimi-code?style=social" height="17" align="texttop"/> [kimi-code](https://github.com/moonshotai/kimi-code) - the starting point for next-gen agents
 - <img src="https://img.shields.io/github/stars/ThePrimeagen/99?style=social" height="17" align="texttop"/> [99](https://github.com/ThePrimeagen/99) - neovim AI agent done right
 - <img src="https://img.shields.io/github/stars/carlrobertoh/ProxyAI?style=social" height="17" align="texttop"/> [ProxyAI](https://github.com/carlrobertoh/ProxyAI) - the leading open-source AI copilot for JetBrains
+- <img src="https://img.shields.io/github/stars/AppsTRDesign/AI-IQ-300?style=social" height="17" align="texttop"/> [AI-IQ-300](https://github.com/AppsTRDesign/AI-IQ-300) - a desktop AI agent for Ollama, LM Studio and llama.cpp that writes files, runs commands and tests the result in a real browser, with an MCP server that lends its tools to other AI programs
 
 [Back to Table of Contents](#table-of-contents)
 
