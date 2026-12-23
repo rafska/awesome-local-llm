@@ -334,6 +334,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/vanna-ai/vanna?style=social" height="17" align="absmiddle"/> [vanna](https://github.com/vanna-ai/vanna) - an open-source Python RAG framework for SQL generation and related functionality
 - <img src="https://img.shields.io/github/stars/zilliztech/claude-context?style=social" height="17" align="absmiddle"/> [claude-context](https://github.com/zilliztech/claude-context) - make entire codebase the context for any coding agent
 - <img src="https://img.shields.io/github/stars/pipeshub-ai/pipeshub-ai?style=social" height="17" align="absmiddle"/> [pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) - open-source context layer for AI agents and enterprise AI search with permission-aware search and cited answers across 30+ sources via MCP, SDKs, and built-in agents
+- ![GitHub stars](https://img.shields.io/github/stars/MalgTruevero/bocconcini_crunch?style=social) [bocconcini](https://github.com/MalgTruevero/bocconcini_crunch) - Python library that measures a small local model's real context window, RAM and speed, then sizes document chunks and budgets from that measurement instead of fixed caps, refusing loudly instead of silently dropping pieces
 
 [Back to Table of Contents](#table-of-contents)
 
