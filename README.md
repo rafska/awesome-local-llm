@@ -92,6 +92,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ## User Interfaces
 
+- <img src="https://img.shields.io/github/stars/btesser/bmo?style=social" height="17" align="absmiddle"/> [Agent BMO](https://github.com/btesser/bmo) - macOS voice interface for the on-device Apple Intelligence model with local speech recognition, speech synthesis, and an animated Swift face
 - <img src="https://img.shields.io/github/stars/open-webui/open-webui?style=social" height="17" align="absmiddle"/> [Open WebUI](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="absmiddle"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="absmiddle"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
