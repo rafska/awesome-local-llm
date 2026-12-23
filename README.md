@@ -92,6 +92,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ## User Interfaces
 
+- [aiFetchly](https://www.aifetchly.com) - local-first desktop AI agent for business automation that can work with local models via Ollama and LM Studio, with local knowledge, scheduled workflows and plugins/MCP ([GitHub](https://github.com/robertzengcn/aiFetchly), Apache-2.0, freemium)
+
 - <img src="https://img.shields.io/github/stars/open-webui/open-webui?style=social" height="17" align="texttop"/> [Open WebUI](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="texttop"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="texttop"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
