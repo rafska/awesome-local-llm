@@ -96,6 +96,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="absmiddle"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="absmiddle"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
 - <img src="https://img.shields.io/github/stars/n4ze3m/page-assist?style=social" height="17" align="absmiddle"/> [Page Assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
+- <img src="https://img.shields.io/github/stars/Kshot3000/Athena-Open-Source-?style=social" height="17" align="absmiddle"/> [Athena](https://github.com/Kshot3000/Athena-Open-Source-) - free, open-source AI assistant that runs entirely on-device on Windows and Android, with local models and on-device voice
 
 [Back to Table of Contents](#table-of-contents)
 
