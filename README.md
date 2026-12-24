@@ -87,6 +87,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/brontoguana/krasis?style=social" height="17" align="absmiddle"/> [krasis](https://github.com/brontoguana/krasis) - a Hybrid LLM runtime which focuses on efficient running of larger models on consumer grade VRAM limited hardware
 - <img src="https://img.shields.io/github/stars/intel/llm-scaler?style=social" height="17" align="absmiddle"/> [llm-scaler](https://github.com/intel/llm-scaler) - run LLMs on Intel Arc™ Pro B60 and B70 GPUs
 - <img src="https://img.shields.io/github/stars/nlzy/vllm-gfx906?style=social" height="17" align="absmiddle"/> [vllm-gfx906](https://github.com/nlzy/vllm-gfx906) - vLLM for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60
+- <img src="https://img.shields.io/github/stars/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine?style=social" height="17" align="absmiddle"/> [Local-Quen4-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) - zero-dependency C++20 engine to run `Qwen4-35B-A3B` (36 GB Q4_K_M) locally on 16 GB Apple Silicon M4/M5 via CPU & NVMe SSD streaming with zero swap
+- <img src="https://img.shields.io/github/stars/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine?style=social" height="17" align="absmiddle"/> [Local-Ornith-35B-Apple-M4-Engine](https://github.com/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine) - zero-dependency C++20 engine to run `Ornith-1.5-35B-A3B` (35B MoE) locally on 16 GB Apple Silicon M4/M5 via CPU & NVMe SSD streaming with zero swap
 
 [Back to Table of Contents](#table-of-contents)
 
