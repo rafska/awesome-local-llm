@@ -319,7 +319,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/awslabs/mcp?style=social" height="17" align="absmiddle"/> [awslabs/mcp](https://github.com/awslabs/mcp) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP
 - <img src="https://img.shields.io/github/stars/sooperset/mcp-atlassian?style=social" height="17" align="absmiddle"/> [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - <img src="https://img.shields.io/github/stars/bytebase/dbhub?style=social" height="17" align="absmiddle"/> [dbhub](https://github.com/bytebase/dbhub) - zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite
-
+- <img src="https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=social" height="17" align="absmiddle"/> [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - zero-dependency Python MCP server for post-quantum HTTP 402 agent settlement with ML-DSA-65, ML-KEM-768, SQLite WAL spend limits, and a kill switch
+  
 [Back to Table of Contents](#table-of-contents)
 
 ### Retrieval-Augmented Generation
