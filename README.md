@@ -478,6 +478,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/YouTube-black?logo=youtube&logoColor=white&labelColor=%23FF0000" height="17" align="absmiddle"/> [Miyconst](https://www.youtube.com/@Miyconst) - tests of various types of hardware capable of running LLMs
 - [Kolosal - LLM Memory calculator](https://www.kolosal.ai/memory-calculator) - estimate the RAM requirements of any GGUF model instantly
 - [LLM Inference VRAM & GPU Requirement Calculator](https://app.linpp2009.com/en/llm-gpu-memory-calculator) - calculate how many GPUs you need to deploy LLMs
+- [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org) - deterministic calculator that checks whether a local open-weight LLM fits Mac unified memory, NVIDIA VRAM or CPU RAM at a chosen quantization and context.
 - <img src="https://img.shields.io/github/stars/vosen/ZLUDA?style=social" height="17" align="absmiddle"/> [ZLUDA](https://github.com/vosen/ZLUDA) - CUDA on non-NVIDIA GPUs
 - [Strix Halo AI Toolboxes](https://strix-halo-toolboxes.com/) - toolboxes for GenAI on AMD Ryzen AI MAX+: containerized environments for LLMs, Image Generation, and Fine-tuning
 - [Strix Halo Wiki](https://strixhalo.wiki/) - a website to gather important information and practical guides for systems powered by AMD Ryzen AI MAX and MAX+ processors
