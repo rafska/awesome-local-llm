@@ -87,6 +87,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/brontoguana/krasis?style=social" height="17" align="absmiddle"/> [krasis](https://github.com/brontoguana/krasis) - a Hybrid LLM runtime which focuses on efficient running of larger models on consumer grade VRAM limited hardware
 - <img src="https://img.shields.io/github/stars/intel/llm-scaler?style=social" height="17" align="absmiddle"/> [llm-scaler](https://github.com/intel/llm-scaler) - run LLMs on Intel Arc™ Pro B60 and B70 GPUs
 - <img src="https://img.shields.io/github/stars/nlzy/vllm-gfx906?style=social" height="17" align="absmiddle"/> [vllm-gfx906](https://github.com/nlzy/vllm-gfx906) - vLLM for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60
+- <img src="https://img.shields.io/github/stars/maralski/dory2-metal?style=social" height="17" align="absmiddle"/> [dory2-metal](https://github.com/maralski/dory2-metal) - run NVIDIA's Nemotron-Labs Dory2.0-4B on Apple Silicon, with OpenAI, Anthropic and Ollama APIs
 
 [Back to Table of Contents](#table-of-contents)
 
