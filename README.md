@@ -87,6 +87,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/brontoguana/krasis?style=social" height="17" align="absmiddle"/> [krasis](https://github.com/brontoguana/krasis) - a Hybrid LLM runtime which focuses on efficient running of larger models on consumer grade VRAM limited hardware
 - <img src="https://img.shields.io/github/stars/intel/llm-scaler?style=social" height="17" align="absmiddle"/> [llm-scaler](https://github.com/intel/llm-scaler) - run LLMs on Intel Arc™ Pro B60 and B70 GPUs
 - <img src="https://img.shields.io/github/stars/nlzy/vllm-gfx906?style=social" height="17" align="absmiddle"/> [vllm-gfx906](https://github.com/nlzy/vllm-gfx906) - vLLM for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60
+- <img src="https://img.shields.io/github/stars/zach0028/oxil?style=social" height="17" align="absmiddle"/> [OXIL](https://github.com/zach0028/oxil) - pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (GGUF, MLX, FP8, FITQ) with NVMe KV-cache cold resume, HYPIC mid-context edit stitching, and a native MacBook notch HUD
 
 [Back to Table of Contents](#table-of-contents)
 
