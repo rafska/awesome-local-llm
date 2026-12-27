@@ -319,6 +319,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/awslabs/mcp?style=social" height="17" align="absmiddle"/> [awslabs/mcp](https://github.com/awslabs/mcp) - AWS MCP Servers — helping you get the most out of AWS, wherever you use MCP
 - <img src="https://img.shields.io/github/stars/sooperset/mcp-atlassian?style=social" height="17" align="absmiddle"/> [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) - MCP server for Atlassian tools (Confluence, Jira)
 - <img src="https://img.shields.io/github/stars/bytebase/dbhub?style=social" height="17" align="absmiddle"/> [dbhub](https://github.com/bytebase/dbhub) - zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite
+- <img src="https://img.shields.io/github/stars/Pinchloaf/compute-on-demand-mainnet?style=social" height="17" align="absmiddle"/> [compute-on-demand](https://github.com/Pinchloaf/compute-on-demand-mainnet) - MCP server for a peer-to-peer marketplace where agents buy and sell local LLM inference and image generation from other PCs, settled in USDC on Base
 
 [Back to Table of Contents](#table-of-contents)
 
