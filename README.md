@@ -525,6 +525,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 
 - <img src="https://img.shields.io/github/stars/sybil-solutions/inference-optimisation-skill?style=social" height="17" align="absmiddle"/> [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
 - <img src="https://img.shields.io/github/stars/vllm-project/production-stack?style=social" height="17" align="absmiddle"/> [vLLM Production Stack](https://github.com/vllm-project/production-stack) - vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization
+- <img src="https://img.shields.io/badge/Guide-555555" height="17" align="absmiddle"/> [Slow first reply in Ollama on Mac](https://www.macbaram.com/guides/keep-ollama-running-while-display-sleeps/#idle-check) - check `ollama ps` before the next prompt and compare `load_duration` across two requests to spot a possible model reload
 
 [Back to Table of Contents](#table-of-contents)
 
