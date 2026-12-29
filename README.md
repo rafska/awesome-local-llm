@@ -409,6 +409,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/Giskard-AI/giskard?style=social" height="17" align="absmiddle"/> [giskard](https://github.com/Giskard-AI/giskard) - an open-source evaluation & testing for AI & LLM systems
 - <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=social" height="17" align="absmiddle"/> [agenta](https://github.com/Agenta-AI/agenta) - an open-source workspace where you and your team build agents and automations
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA-NeMo/evaluator?style=social" height="17" align="absmiddle"/> [Evaluator](https://github.com/NVIDIA-NeMo/evaluator) - open-source library for scalable, reproducible evaluation of AI models and benchmarks
+- <img src="https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social" height="17" align="absmiddle"/> [traceroot](https://github.com/traceroot-ai/traceroot) - an open-source, self-hostable platform for tracing AI agents, checking production runs with detectors and running dataset evals
 
 [Back to Table of Contents](#table-of-contents)
 
