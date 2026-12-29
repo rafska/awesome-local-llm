@@ -409,6 +409,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/Giskard-AI/giskard?style=social" height="17" align="absmiddle"/> [giskard](https://github.com/Giskard-AI/giskard) - an open-source evaluation & testing for AI & LLM systems
 - <img src="https://img.shields.io/github/stars/Agenta-AI/agenta?style=social" height="17" align="absmiddle"/> [agenta](https://github.com/Agenta-AI/agenta) - an open-source workspace where you and your team build agents and automations
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA-NeMo/evaluator?style=social" height="17" align="absmiddle"/> [Evaluator](https://github.com/NVIDIA-NeMo/evaluator) - open-source library for scalable, reproducible evaluation of AI models and benchmarks
+- <img src="https://img.shields.io/github/stars/1ouxilisi/llm-serving-bench?style=social" height="17" align="absmiddle"/> [llm-serving-bench](https://github.com/1ouxilisi/llm-serving-bench) - load-testing and SLO-gate benchmark for OpenAI-compatible LLM serving: closed/open-loop arrival, JSONL traffic replay with tool loops, vLLM Prometheus metrics, soak drift, and baseline regression gate (102 tests, CPU mock mode)
 
 [Back to Table of Contents](#table-of-contents)
 
