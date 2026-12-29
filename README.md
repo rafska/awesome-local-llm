@@ -372,6 +372,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/simular-ai/Agent-S?style=social" height="17" align="absmiddle"/> [Agent-S](https://github.com/simular-ai/Agent-S) - an open agentic framework that uses computers like a human
 - <img src="https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=social" height="17" align="absmiddle"/> [self-operating-computer](https://github.com/OthersideAI/self-operating-computer) - a framework to enable multimodal models to operate a computer
 - <img src="https://img.shields.io/github/stars/MiniMax-AI/OpenRoom?style=social" height="17" align="absmiddle"/> [OpenRoom](https://github.com/MiniMax-AI/OpenRoom) - a browser-based desktop where AI Agent operates every app through natural language, from MiniMaxAI
+- <img src="https://img.shields.io/github/stars/Moresyl/AstraDesk?style=social" height="17" align="absmiddle"/> [AstraDesk](https://github.com/Moresyl/AstraDesk) - a Windows desktop for local agents to inspect controls and send input in a separate session via MCP or Ollama-style tool calls
 
 [Back to Table of Contents](#table-of-contents)
 
