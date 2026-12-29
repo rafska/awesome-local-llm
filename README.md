@@ -404,6 +404,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 ### Testing, Evaluation and Observability
 
 - <img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social" height="17" align="absmiddle"/> [langfuse](https://github.com/langfuse/langfuse) - an open-source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more
+- <img src="https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social" height="17" align="absmiddle"/> [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare n8n mission manifests locally using synthetic observations, without a model API key.
 - <img src="https://img.shields.io/github/stars/comet-ml/opik?style=social" height="17" align="absmiddle"/> [opik](https://github.com/comet-ml/opik) - debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards
 - <img src="https://img.shields.io/github/stars/traceloop/openllmetry?style=social" height="17" align="absmiddle"/> [openllmetry](https://github.com/traceloop/openllmetry) - an open-source observability for your LLM application, based on OpenTelemetry
 - <img src="https://img.shields.io/github/stars/Giskard-AI/giskard?style=social" height="17" align="absmiddle"/> [giskard](https://github.com/Giskard-AI/giskard) - an open-source evaluation & testing for AI & LLM systems
