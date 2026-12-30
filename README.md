@@ -96,6 +96,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="absmiddle"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="absmiddle"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
 - <img src="https://img.shields.io/github/stars/n4ze3m/page-assist?style=social" height="17" align="absmiddle"/> [Page Assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
+- <img src="https://img.shields.io/github/stars/ferdousbhai/ghost?style=social" height="17" align="absmiddle"/> [Ghost](https://github.com/ferdousbhai/ghost) - native Rust + GTK4/SwiftUI personal AI assistant over local mail, chats, calendar, notes, photos, and files using local Gemma 4 E2B + 0.8B CPU routing or subscription CLI failover
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -466,6 +467,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/minitap-ai/mobile-use?style=social" height="17" align="absmiddle"/> [mobile-use](https://github.com/minitap-ai/mobile-use) - a powerful, open-source AI agent that controls your Android or IOS device using natural language
 - <img src="https://img.shields.io/github/stars/gabber-dev/gabber?style=social" height="17" align="absmiddle"/> [gabber](https://github.com/gabber-dev/gabber) - build AI applications that can see, hear, and speak using your screens, microphones, and cameras as inputs
 - <img src="https://img.shields.io/github/stars/sevenreasons/promptcat?style=social" height="17" align="absmiddle"/> [promptcat](https://github.com/sevenreasons/promptcat) - a zero-dependency prompt manager/catalog/library in a single HTML file
+- <img src="https://img.shields.io/github/stars/ferdousbhai/for-you?style=social" height="17" align="absmiddle"/> [For you](https://github.com/ferdousbhai/for-you) - local inbox triage daemon and CLI using a 774 MiB CPU decision model to filter mail, chats, calendar, and GitHub into 1-click actions with undo and event-gated coding-agent triggers
 
 [Back to Table of Contents](#table-of-contents)
 
