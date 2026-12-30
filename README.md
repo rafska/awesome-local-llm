@@ -96,6 +96,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="absmiddle"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="absmiddle"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
 - <img src="https://img.shields.io/github/stars/n4ze3m/page-assist?style=social" height="17" align="absmiddle"/> [Page Assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
+- <img src="https://img.shields.io/github/stars/Adityasah2004/Locally-AI?style=social" height="17" align="absmiddle"/> [Locally AI](https://github.com/Adityasah2004/Locally-AI) - Linux desktop app that finds your GGUF files, picks a model for each request, and works with your calendar, mail and notes
 
 [Back to Table of Contents](#table-of-contents)
 
