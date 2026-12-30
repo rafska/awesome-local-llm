@@ -424,7 +424,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/murtaza-nasir/maestro?style=social" height="17" align="absmiddle"/> [maestro](https://github.com/murtaza-nasir/maestro) - an AI-powered research application designed to streamline complex research tasks
 
 [Back to Table of Contents](#table-of-contents)
-
+- <img src="https://img.shields.io/github/stars/parsa-p2p/neural-nce?style=social" height="17" align="absmiddle"/> [Neural NCE](https://github.com/parsa-p2p/neural-nce) - zero-touch local GGUF training engine for 6 GB VRAM GPUs: expand Shared-Expert FFN neurons (4B–35B MoE, 0 original weight bytes modified) with Script-Matched Conditional Uncensored Mode and Single-Language Lock
 ### Training and Fine-tuning
 
 - <img src="https://img.shields.io/github/stars/p-e-w/heretic?style=social" height="17" align="absmiddle"/> [heretic](https://github.com/p-e-w/heretic) - training-free language model modification: remove censorship, suppress slop, reduce sycophancy, and more
