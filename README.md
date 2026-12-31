@@ -114,6 +114,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [CyberGym](https://www.cybergym.io/) - evaluating AI agents' real-world cybersecurity capabilities at scale
 - <img src="https://img.shields.io/github/stars/IBM/vakra?style=social" height="17" align="absmiddle"/> [vakra](https://github.com/IBM/vakra) -  a benchmark for evaluating multi-hop, multi-source tool-calling in AI agents
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA/swe-serve?style=social" height="17" align="absmiddle"/> [swe-serve](https://github.com/NVIDIA/swe-serve) - an agentic benchmark of 53 production inference-engineering tasks derived from merged SGLang pull requests, run with Harbor
+- <img src="https://img.shields.io/github/stars/xxjrq/ai0006-open-ai-index?style=social" height="17" align="absmiddle"/> [ai0006 Local LLM Hardware & Calculators](https://ai0006.com/rankings/local-llm-hardware) - open-weight hardware fit matrix, browser-based [VRAM](https://ai0006.com/tools/vram-calculator) & [GGUF quantization](https://ai0006.com/tools/gguf-calculator) sizers, and an [MIT JSON mirror](https://github.com/xxjrq/ai0006-open-ai-index)
 
 [Back to Table of Contents](#table-of-contents)
 
