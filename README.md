@@ -92,6 +92,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ## User Interfaces
 
+- <img src="https://img.shields.io/github/stars/ss0m-lgtm/HyperChat?style=social" height="17" align="absmiddle"/> [Hyper Chat](https://github.com/ss0m-lgtm/HyperChat) - 1.8 MB native Win32 C++20 desktop client for llama.cpp (2.3 MB UI RAM, 0% idle GPU) with Swarm v2, 4K-8K Code Pager, Vision, Voice, MCP, and offline mode
+
 - <img src="https://img.shields.io/github/stars/open-webui/open-webui?style=social" height="17" align="absmiddle"/> [Open WebUI](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - <img src="https://img.shields.io/github/stars/oobabooga/textgen?style=social" height="17" align="absmiddle"/> [TextGen](https://github.com/oobabooga/textgen) - open-source, private desktop app for local LLMs with text, vision, tool-calling, and OpenAI/Anthropic-compatible API
 - <img src="https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social" height="17" align="absmiddle"/> [SillyTavern](https://github.com/SillyTavern/SillyTavern) - LLM Frontend for Power Users
@@ -569,7 +571,6 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 - [<img src="https://img.shields.io/badge/GenAI_monitor-black?logo=telegram&logoColor=white&labelColor=%2326A5E4" height="17" align="absmiddle" alt="GenAI monitor">](https://t.me/genaimon) - monitoring updates & fresh releases related to LLMs, diffusion models and Generative AI
 - [<img src="https://img.shields.io/badge/0xSero-black?logo=x&logoColor=white&labelColor=%23555555" height="17" align="absmiddle" alt="0xSero">](https://x.com/0xSero) - hands-on experiments with multi-GPU setups, model quantization and local LLM inference
 - [<img src="https://img.shields.io/badge/MiaAI__lab-black?logo=x&logoColor=white&labelColor=%23555555" height="17" align="absmiddle" alt="MiaAI_lab">](https://x.com/MiaAI_lab) - deployment recipes, benchmarks and inference optimizations for running large open models on NVIDIA DGX Spark and RTX GPUs
-
 
 [Back to Table of Contents](#table-of-contents)
 
