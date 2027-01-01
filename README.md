@@ -361,6 +361,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/moonshotai/kimi-code?style=social" height="17" align="absmiddle"/> [kimi-code](https://github.com/moonshotai/kimi-code) - the starting point for next-gen agents
 - <img src="https://img.shields.io/github/stars/ThePrimeagen/99?style=social" height="17" align="absmiddle"/> [99](https://github.com/ThePrimeagen/99) - neovim AI agent done right
 - <img src="https://img.shields.io/github/stars/carlrobertoh/ProxyAI?style=social" height="17" align="absmiddle"/> [ProxyAI](https://github.com/carlrobertoh/ProxyAI) - the leading open-source AI copilot for JetBrains
+- <img src="https://img.shields.io/github/stars/dommurphy155/atlas?style=social" height="17" align="absmiddle"/> [Atlas](https://github.com/dommurphy155/atlas) - self-hosted dashboard and proxy for Claude Code, Codex, Hermes, OpenCode and Pi, with free, paid and local model switching ([website](https://atlasagentstack.com))
 
 [Back to Table of Contents](#table-of-contents)
 
