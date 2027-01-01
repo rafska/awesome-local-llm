@@ -57,6 +57,8 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 
 ## Inference engines
 
+- <img src="https://img.shields.io/github/stars/ss0m-lgtm/HyperEngine?style=social" height="17" align="absmiddle"/> [HyperEngine](https://github.com/ss0m-lgtm/HyperEngine) - 1.03 MB bare-metal C++20 Vulkan Wave64 GGUF inference engine (37 custom SPIR-V shaders, 0 DLLs) tuned for older non-Tensor-Core GPUs like AMD Polaris RX 580
+
 - <img src="https://img.shields.io/github/stars/ollama/ollama?style=social" height="17" align="absmiddle"/> [ollama](https://github.com/ollama/ollama) - get up and running with LLMs
 - <img src="https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social" height="17" align="absmiddle"/> [llama.cpp](https://github.com/ggml-org/llama.cpp) - LLM inference in C/C++
 - <img src="https://img.shields.io/github/stars/vllm-project/vllm?style=social" height="17" align="absmiddle"/> [vllm](https://github.com/vllm-project/vllm) - a high-throughput and memory-efficient inference and serving engine for LLMs
@@ -569,7 +571,6 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 - [<img src="https://img.shields.io/badge/GenAI_monitor-black?logo=telegram&logoColor=white&labelColor=%2326A5E4" height="17" align="absmiddle" alt="GenAI monitor">](https://t.me/genaimon) - monitoring updates & fresh releases related to LLMs, diffusion models and Generative AI
 - [<img src="https://img.shields.io/badge/0xSero-black?logo=x&logoColor=white&labelColor=%23555555" height="17" align="absmiddle" alt="0xSero">](https://x.com/0xSero) - hands-on experiments with multi-GPU setups, model quantization and local LLM inference
 - [<img src="https://img.shields.io/badge/MiaAI__lab-black?logo=x&logoColor=white&labelColor=%23555555" height="17" align="absmiddle" alt="MiaAI_lab">](https://x.com/MiaAI_lab) - deployment recipes, benchmarks and inference optimizations for running large open models on NVIDIA DGX Spark and RTX GPUs
-
 
 [Back to Table of Contents](#table-of-contents)
 
