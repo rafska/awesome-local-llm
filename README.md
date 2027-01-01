@@ -166,6 +166,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [SWE-FastContext](https://huggingface.co/collections/microsoft/swe-fastcontext) - a family of code-search models from Microsoft powering the Explore subagent for coding agents
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [AesCode-32B](https://huggingface.co/microsoft/AesCode-32B) & [AesCode-8B](https://huggingface.co/microsoft/AesCode-8B) - models from Microsoft that generates information-rich visual artifacts such as slides, posters, and dashboards as HTML/CSS
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [MusaCoder-27B](https://huggingface.co/MooreThreads/MusaCoder-27B) - a code model developed by Moore Threads for PyTorch-to-CUDA/MUSA native kernel generation
+- <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [Telemach-1.5B](https://huggingface.co/LaertesAI/Telemach-1.5B) & [Telemach-7B](https://huggingface.co/LaertesAI/Telemach-7B) - Apache 2.0 compact coding models fine-tuned on Qwen2.5-Coder for local code generation and hybrid coding-agent workflows
 
 [Back to Table of Contents](#table-of-contents)
 
@@ -261,6 +262,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [Hunyuan3D](https://huggingface.co/collections/tencent/hunyuan3d) - a collection of everything related (models, datasets etc.) to 3D assets generation from Tencent
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [Hunyuan-GameCraft-1.0](https://huggingface.co/tencent/Hunyuan-GameCraft-1.0) - a novel framework for high-dynamic interactive video generation in game environments
 - <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [void-model](https://huggingface.co/netflix/void-model) - a model from Netflix that removes objects from videos along with all interactions they induce on the scene — not just secondary effects like shadows and reflections, but physical interactions like objects falling when a person is removed
+- <img src="https://img.shields.io/badge/Hugging%20Face-black?logo=huggingface&logoColor=%23FFD21E&labelColor=black" height="17" align="absmiddle"/> [Nostos-0.6B](https://huggingface.co/LaertesAI/Nostos-0.6B) - an Apache 2.0 ultra-compact 0.6B JSON tool-calling model (<2 GB VRAM) fine-tuned on Qwen3-0.6B for local agent tool routing
 
 [Back to Table of Contents](#table-of-contents)
 
