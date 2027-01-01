@@ -557,6 +557,7 @@ Improves Code Generation](https://arxiv.org/pdf/2604.01193)
 
 - <img src="https://img.shields.io/github/stars/jamesob/local-llm?style=social" height="17" align="absmiddle"/> [local-llm](https://github.com/jamesob/local-llm) - everything jamesob knows about running LLMs locally
 - [Self-hosted AI coding that just works](https://www.reddit.com/r/LocalLLaMA/comments/1lt4y1z/selfhosted_ai_coding_that_just_works/)
+- <img src="https://img.shields.io/github/stars/teamcolamoon/self-hosted-ai-tools?style=social" height="17" align="absmiddle"/> [self-hosted-ai-tools](https://github.com/teamcolamoon/self-hosted-ai-tools) - which self-hosted AI tools are still maintained, checked weekly, with replacements for the ones that have closed
 
 [Back to Table of Contents](#table-of-contents)
 
