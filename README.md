@@ -114,6 +114,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - [CyberGym](https://www.cybergym.io/) - evaluating AI agents' real-world cybersecurity capabilities at scale
 - <img src="https://img.shields.io/github/stars/IBM/vakra?style=social" height="17" align="absmiddle"/> [vakra](https://github.com/IBM/vakra) -  a benchmark for evaluating multi-hop, multi-source tool-calling in AI agents
 - <img src="https://img.shields.io/badge/NVIDIA-%25?logo=nvidia&labelColor=white" height="17" align="absmiddle"/> <img src="https://img.shields.io/github/stars/NVIDIA/swe-serve?style=social" height="17" align="absmiddle"/> [swe-serve](https://github.com/NVIDIA/swe-serve) - an agentic benchmark of 53 production inference-engineering tasks derived from merged SGLang pull requests, run with Harbor
+- <img src="https://img.shields.io/github/stars/UniLM-io/iphone-llm-benchmarks?style=social" height="17" align="absmiddle"/> [iphone-llm-benchmarks](https://github.com/UniLM-io/iphone-llm-benchmarks) - measured tokens per second of 15 small GGUF models on an iPhone 15 Pro Max, plus document questions that count made-up answers (CC BY 4.0 CSV)
 
 [Back to Table of Contents](#table-of-contents)
 
