@@ -52,6 +52,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/menloresearch/jan?style=social" height="17" align="absmiddle"/> [jan](https://github.com/menloresearch/jan) - an open source alternative to ChatGPT that runs 100% offline on your computer
 - <img src="https://img.shields.io/github/stars/ChatBoxAI/ChatBox?style=social" height="17" align="absmiddle"/> [ChatBox](https://github.com/ChatBoxAI/ChatBox) - user-friendly desktop client app for AI models/LLMs
 - <img src="https://img.shields.io/github/stars/lemonade-sdk/lemonade?style=social" height="17" align="absmiddle"/> [lemonade](https://github.com/lemonade-sdk/lemonade) - a local LLM server with GPU and NPU Acceleration
+- <img src="https://img.shields.io/github/stars/OragonLabs/oragon-sdk?style=social" height="17" align="absmiddle"/> [Oragon](https://github.com/OragonLabs/oragon-sdk) - serve LLMs and voice to many users at once on CPU or GPU, with an OpenAI-compatible API (open-source SDK, closed-source engine)
 
 [Back to Table of Contents](#table-of-contents)
 
