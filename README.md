@@ -52,6 +52,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/menloresearch/jan?style=social" height="17" align="absmiddle"/> [jan](https://github.com/menloresearch/jan) - an open source alternative to ChatGPT that runs 100% offline on your computer
 - <img src="https://img.shields.io/github/stars/ChatBoxAI/ChatBox?style=social" height="17" align="absmiddle"/> [ChatBox](https://github.com/ChatBoxAI/ChatBox) - user-friendly desktop client app for AI models/LLMs
 - <img src="https://img.shields.io/github/stars/lemonade-sdk/lemonade?style=social" height="17" align="absmiddle"/> [lemonade](https://github.com/lemonade-sdk/lemonade) - a local LLM server with GPU and NPU Acceleration
+- [NEUROBOY](https://neuroboy.ai) - local-first desktop app for Apple Silicon that hot-swaps 32 MB domain-specialist LoRA cartridges (Finance, Systems Dev, Parametric 3D CAD, Clinical, Legal) onto a single quantized 9B core with offline Metal inference and an MCP server
 
 [Back to Table of Contents](#table-of-contents)
 
