@@ -87,6 +87,7 @@ A curated list of awesome platforms, tools, practices and resources that helps r
 - <img src="https://img.shields.io/github/stars/brontoguana/krasis?style=social" height="17" align="absmiddle"/> [krasis](https://github.com/brontoguana/krasis) - a Hybrid LLM runtime which focuses on efficient running of larger models on consumer grade VRAM limited hardware
 - <img src="https://img.shields.io/github/stars/intel/llm-scaler?style=social" height="17" align="absmiddle"/> [llm-scaler](https://github.com/intel/llm-scaler) - run LLMs on Intel Arc™ Pro B60 and B70 GPUs
 - <img src="https://img.shields.io/github/stars/nlzy/vllm-gfx906?style=social" height="17" align="absmiddle"/> [vllm-gfx906](https://github.com/nlzy/vllm-gfx906) - vLLM for AMD gfx906 GPUs, e.g. Radeon VII / MI50 / MI60
+- <img src="https://img.shields.io/github/stars/augmentation-ai/Augur?style=social" height="17" align="absmiddle"/> [Augur](https://github.com/augmentation-ai/Augur) - local Linux CPU inference runtime (Rust + clean-room Apache-2.0 Pure-AugLang v3.0.0 runtime modules targeting 5-9 GB GGUF/MoE models without Python or GPU dependencies)
 
 [Back to Table of Contents](#table-of-contents)
 
